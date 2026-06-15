@@ -53,7 +53,7 @@ Nach Abschluss dieses Selbstlernkurses können Sie:
 
 4. kurze Fallvignetten sozialdidaktisch auswerten,
 5. einen bestehenden Moodle-Kurs anhand eines sozialdidaktischen Analysegitters prüfen,
-6. technische Gestaltungsfragen mit pädagogischer Verantwortung, Machtverhältnissen, Teilhabe und beruflicher Handlungskompetenz verknüpfen.
+6. technische Gestaltungsfragen mit pädagogischer Verantwortung, Machtverhältnissen, Teilhabe und beruflicher Handlungskompetenz verbinden.
 
 **Kommunikative und reflexive Kompetenzen**
 
@@ -307,16 +307,35 @@ Beantworten Sie innerhalb von drei Klicks folgende Fragen:
 
 ### 3.2 Analysegitter für Ihren Moodle-Kurs
 
-Füllen Sie das Raster für einen konkreten Kurs aus. Arbeiten Sie knapp, aber präzise.
+Das folgende Raster ist bewusst als Arbeitsvorlage angelegt. Die eckigen LiaScript-Klammern werden hier nicht verwendet, weil sie in Tabellen als Quiz- beziehungsweise Eingabefelder interpretiert werden können. Tragen Sie Ihre Notizen daher direkt in die freien Textfelder oder in eine kopierte Vorlage ein.
 
 | Perspektive | Beobachtung im Kurs | Risiko | Entwicklungsschritt |
 |------------|---------------------|--------|---------------------|
-| **Person** | [[...]] | [[...]] | [[...]] |
-| **Situation** | [[...]] | [[...]] | [[...]] |
-| **Theorie** | [[...]] | [[...]] | [[...]] |
-| **Interaktion** | [[...]] | [[...]] | [[...]] |
-| **Institution** | [[...]] | [[...]] | [[...]] |
-| **Verantwortung** | [[...]] | [[...]] | [[...]] |
+| **Person** | Welche Lernvoraussetzungen, Ressourcen oder Unsicherheiten werden sichtbar? | Was passiert, wenn diese Perspektive unberücksichtigt bleibt? | Welche konkrete Veränderung stärkt Orientierung und Teilhabe? |
+| **Situation** | Welche berufliche oder institutionelle Ausgangssituation trägt den Abschnitt? | Wo bleibt der Praxis- oder Lebensweltbezug unklar? | Welche Fallvignette, Leitfrage oder Handlungssituation kann den Einstieg tragen? |
+| **Theorie** | Welche Begriffe, Modelle oder Texte helfen beim fachlichen Deuten? | Wo bleibt Theorie reine Materialablage? | Wie wird Theorie als Analysewerkzeug nutzbar? |
+| **Interaktion** | Wo entstehen Austausch, Rückfrage, Peer-Feedback oder Perspektivwechsel? | Wo arbeiten Lernende nur isoliert Aufgaben ab? | Welche Austauschform unterstützt fachliche Urteilsbildung? |
+| **Institution** | Welche Rollen, Fristen, Regeln, Bewertungslogiken oder Zugänge prägen den Kurs? | Wo entstehen Intransparenz, Machtasymmetrien oder unnötige Hürden? | Welche Regel, Frist oder Erwartung muss klarer beschrieben werden? |
+| **Verantwortung** | Welche fachlich begründete Entscheidung oder Handlungsoption soll sichtbar werden? | Wo bleibt die Aufgabe auf Reproduktion oder Abgabe beschränkt? | Wie wird am Ende professionelle Verantwortung erkennbar? |
+
+> **✍️ Arbeitsauftrag**
+>
+> Wählen Sie eine Zeile aus dem Raster aus und formulieren Sie dazu einen konkreten Entwicklungsschritt für Ihren Kurs. Beginnen Sie mit: „Ich verändere in meinem Kurs ... , damit ...“
+
+#### Kopiervorlage für Ihre eigene Kursanalyse
+
+```markdown
+# Sozialdidaktisches Analysegitter für meinen Moodle-Kurs
+
+| Perspektive | Beobachtung im Kurs | Risiko | Entwicklungsschritt |
+|------------|---------------------|--------|---------------------|
+| Person |  |  |  |
+| Situation |  |  |  |
+| Theorie |  |  |  |
+| Interaktion |  |  |  |
+| Institution |  |  |  |
+| Verantwortung |  |  |  |
+```
 
 ---
 
